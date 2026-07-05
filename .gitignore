@@ -1,0 +1,7 @@
+# Go build output
+/nixstream-edge
+/edge
+
+# Local config
+config.yaml
+.env
